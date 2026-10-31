@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abutalha-sayyed.vercel.app/sitemap.xml

@@ -1,0 +1,38 @@
+# Abutalha Shaibaz Sayyed
+
+> Official portfolio of Abutalha Sayyed, a Computer Science student and aspiring software engineer based in Mumbra, Thane, Maharashtra, India.
+
+## About
+
+Abutalha is a B.Sc. Computer Science student at Mulund College Of Commerce with hands-on experience as a freelance backend developer, building websites, developing APIs and handling databases. He has also completed internships in Data Science, Power BI and content writing.
+
+## Expertise
+
+- Python, Java, C++, C, SQL, JavaScript
+- WordPress, HTML5, CSS3, Bootstrap, REST APIs
+- MySQL, SQL Server, Oracle DB, JDBC, database design and query optimization
+- Power BI, Pandas, NumPy, Scikit-learn, EDA and data visualization
+- Git, GitHub, VS Code, IntelliJ IDEA, Postman
+
+## Selected projects
+
+- Brand House Shoe Store Website — WordPress e-commerce site with backend customization.
+- Global Airline Passenger Analytics Dashboard — interactive Power BI dashboard.
+- Personal Portfolio, DigiWallet, VirtualCard, XO-Arena, Wise — see https://github.com/txchyguy
+- Sales Analytics Dashboard — Power BI and Excel.
+
+## Experience
+
+- Writing & Blogging Intern — Marpu Foundation (Mar–Apr 2026)
+- Power BI Intern — SaiKet Systems (Feb–Mar 2026)
+- Data Science Intern — Imarticus Learning, Thane
+- Web Developer (WordPress) — Navjeevan Lokvikas Sanstha (Sep 2025–Mar 2026)
+- Freelance Backend Developer & Data Entry (2025)
+
+## Contact
+
+- Email: mailto:abutalhasayyed82@gmail.com
+- WhatsApp: https://wa.me/917045771126
+- GitHub: https://github.com/txchyguy
+- LinkedIn: https://www.linkedin.com/in/abutalha-sayyed-a2343a3b4
+- Location: Mumbra, Thane, Maharashtra, India
